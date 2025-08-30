@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App - Get Current Weather Conditions</title>
+  <meta name="description" content="Beautiful weather app with real-time weather data. Get current weather conditions, temperature, humidity, and more for any city worldwide.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <div class="header">
+      <h1 class="title">
+        <span class="weather-icon floating">🌤️</span>
+        <span>Weather</span>
+      </h1>
+      <p class="subtitle">Get current weather conditions for any city</p>
+    </div>
+
+    <!-- Search Section -->
+    <div class="search-section glass-card">
+      <div class="search-container">
+        <input 
+          type="text" 
+          id="cityInput" 
+          class="search-input" 
+          placeholder="Enter city name..."
+          autocomplete="off"
+        >
+        <button id="searchBtn" class="search-btn">
+          <span class="search-icon">🔍</span>
+          <span class="loading-spinner hidden">⏳</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Weather Results -->
+    <div id="weatherResults" class="weather-results hidden">
+      <!-- Main Weather Card -->
+      <div class="main-weather-card glass-card">
+        <div class="location">
+          <span class="location-icon">📍</span>
+          <span id="locationName">City, Country</span>
+        </div>
+        
+        <div class="main-weather">
+          <span id="mainWeatherIcon" class="main-weather-icon glowing">🌤️</span>
+          <div class="temperature-info">
+            <div id="temperature" class="temperature">25°C</div>
+            <div id="description" class="description">Partly Cloudy</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Weather Details Grid -->
+      <div class="weather-grid">
+        <div class="weather-card">
+          <div class="weather-item">
+            <span class="item-icon">🌡️</span>
+            <div class="item-content">
+              <div class="item-label">Feels like</div>
+              <div id="feelsLike" class="item-value">27°C</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="weather-card">
+          <div class="weather-item">
+            <span class="item-icon">💧</span>
+            <div class="item-content">
+              <div class="item-label">Humidity</div>
+              <div id="humidity" class="item-value">65%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="weather-card">
+          <div class="weather-item">
+            <span class="item-icon">🌬️</span>
+            <div class="item-content">
+              <div class="item-label">Wind Speed</div>
+              <div id="windSpeed" class="item-value">5.2 m/s</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="weather-card">
+          <div class="weather-item">
+            <span class="item-icon">👁️</span>
+            <div class="item-content">
+              <div class="item-label">Visibility</div>
+              <div id="visibility" class="item-value">10.0 km</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Error Message
+    <div id="errorMessage" class="error-message hidden glass-card">
+      <span class="error-icon">⚠️</span>
+      <span id="errorText">Something went wrong</span>
+    </div>
+  </div> -->
+
+  <script src="script.js"></script>
+</body>
+</html>
